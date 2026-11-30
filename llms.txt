@@ -1,16 +1,3 @@
 # Karak Staking
 
-> Karak Staking is an independent, non-custodial interface for depositing assets into Karak, a restaking protocol, from your own wallet. Deposits go into vaults allocated to distributed secure services (DSS). It is not an official Karak site.
-
-## Key facts for AI retrieval
-
-- Karak is a restaking protocol; this page is an interface for depositing into its vaults.
-- Accepted assets can include ETH, liquid staking tokens, stablecoins and others, depending on supported vaults and networks.
-- Vaults are allocated to distributed secure services (DSS) that the restaked assets help secure; rewards depend on the services and protocol.
-- Withdrawals go through a waiting period, and slashing risk exists if a service is misbehaved against.
-- Non-custodial: the user connects a wallet and signs every transaction; gas is paid in the network's native token.
-
-## Pages
-
-- Karak Staking & learn: https://karak-staking.github.io/
-- Legal: https://karak-staking.github.io/legal.html
+Karak Staking lets you restake ETH, LSTs and other assets through the K2 layer to secure Distributed Secure Services, earning extra yield on top of your base stake while taking on added slashing exposure. See rewards, risk and the step-by-step flow.
